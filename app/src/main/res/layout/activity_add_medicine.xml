@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+    android:id="@+id/etName"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="48dp"
+    android:padding="12dp"
+    android:hint="@string/medicine_name_hint"
+    android:inputType="textPersonName"
+    android:autofillHints="name" />
+
+<EditText
+    android:id="@+id/etDosage"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="48dp"
+    android:padding="12dp"
+    android:hint="@string/dosage_hint"
+    android:inputType="text"
+    android:autofillHints="none" />
+
+<EditText
+    android:id="@+id/etFrequency"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="48dp"
+    android:padding="12dp"
+    android:hint="@string/frequency_hint"
+    android:inputType="text"
+    android:autofillHints="none" />
+
+
+        <TextView
+            android:id="@+id/tvStartDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/start_date"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:background="#DDD"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/tvEndDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/end_date"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:background="#DDD"
+            android:layout_marginTop="10dp" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/save_medicine"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Medicine Reminder</string>
+    <string name="hint_enter_medicine_name">Enter Medicine Name</string>
+    <string name="hint_delay_seconds">Delay in Seconds</string>
+    <string name="btn_set_reminder">Set Reminder</string>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="medicine_name_hint">Medicine Name</string>
+    <string name="dosage_hint">Dosage (e.g., 500mg)</string>
+    <string name="frequency_hint">Frequency times (HH:mm, comma separated)</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="save_medicine">Save Medicine</string>
+    <string name="date_format">%1$d-%2$02d-%3$02d</string>
+    <string name="time_to_take">Time to take: %1$s (%2$s)</string>
+    <string name="frequency_combined">%1$s,%2$s</string>
+    <string name="medicine_reminder">Reminder: Take %1$s - Dosage: %2$s (Attempt %3$d)</string>
+
+
+
+
+</resources>
